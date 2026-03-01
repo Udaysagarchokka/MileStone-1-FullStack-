@@ -1,0 +1,25 @@
+body.bg-gradient {
+    background: linear-gradient(120deg,#1f3c88,#39a2db);
+    color: white;
+    height: 100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.center-box {
+    background: rgba(0,0,0,0.3);
+    padding:40px;
+    border-radius:15px;
+    width:320px;
+}
+
+.hidden { display:none; }
+
+.course-card {
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    margin:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
